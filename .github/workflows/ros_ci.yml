@@ -63,7 +63,7 @@ jobs:
           path: ${{ env.CCACHE_DIR }}
           key: ccache-${{ matrix.ROS_DISTRO }}-${{github.run_id}}
           restore-keys: ccache-${{ matrix.ROS_DISTRO }}-
-      - uses: ros-industrial/industrial_ci@f3c2dc8b4a9e6215f9c00f83e86ca0692970f81d
+      - uses: ros-industrial/industrial_ci@c553397753252d630e88e7e91aa69c6c8a478ee0
 
   check:
     if: always()
